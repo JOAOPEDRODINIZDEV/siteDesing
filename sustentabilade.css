@@ -1,0 +1,360 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 5%;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    z-index: 100;
+    gap: 20px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    order: 1;
+    flex-shrink: 0;
+}
+
+.logo-placeholder {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 8px;
+    text-align: center;
+    padding: 5px;
+    overflow: hidden;
+}
+
+.logo-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.logo-placeholder span {
+    font-weight: bold;
+    font-size: 10px;
+    margin-top: 2px;
+}
+
+nav {
+    order: 2;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #8b5e3c;
+}
+
+.cart-icon {
+    display: none;
+}
+
+/* Container Principal */
+.container {
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 150px);
+    margin: 0;
+    box-shadow: none;
+    overflow: hidden;
+    border-radius: 0;
+}
+
+/* Seção Esquerda (Valores) */
+.valores-section {
+    background-color: #3d5a3d;
+    color: #f4f4f4;
+    padding: 60px 40px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.card {
+    border: 2px solid #fff;
+    padding: 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 280px;
+}
+
+.card.card-full-width {
+    grid-column: 1 / 2;
+    margin-top: 20px;
+}
+
+.card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 12px;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+/* Seção Direita (Foto) */
+.foto-section {
+    background-color: #c9b8a0;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 40px;
+    position: relative;
+}
+
+.foto-section img {
+    width: 280px;
+    height: 360px;
+    border: 2px solid #3d5a3d;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 30px;
+}
+
+/* Placeholder para indicar onde a foto vai */
+.placeholder {
+    width: 280px;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #3d5a3d;
+    border-radius: 50%;
+    color: #3d5a3d;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+}
+
+/* Seção Sustentabilidade */
+.sustainability-section {
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 150px);
+    margin: 0;
+    box-shadow: none;
+    overflow: hidden;
+    border-radius: 0;
+}
+
+.sustainability-left {
+    background-color: #3d5a3d;
+    color: #fff;
+    padding: 80px 60px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.sustainability-left h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 60px;
+    line-height: 1.4;
+    letter-spacing: 1px;
+}
+
+.sustainability-item {
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sustainability-item h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sustainability-item p {
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 300;
+    max-width: 300px;
+}
+
+.sustainability-icon {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sustainability-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.sustainability-right {
+    background-color: #c9b8a0;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.sustainability-right h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 60px;
+    color: #3d5a3d;
+    line-height: 1.4;
+    letter-spacing: 1px;
+}
+
+.sustainability-right-item {
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sustainability-right-item h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #3d5a3d;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sustainability-right-item p {
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 300;
+    color: #333;
+    max-width: 300px;
+}
+
+.sustainability-right-icon {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sustainability-right-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        min-height: auto;
+        border-radius: 0;
+    }
+
+    .valores-section,
+    .foto-section {
+        width: 100%;
+        padding: 40px 20px;
+    }
+    
+    .foto-section {
+        min-height: auto;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card.card-full-width {
+        grid-column: 1;
+        margin-top: 0;
+    }
+
+    .foto-section img,
+    .placeholder {
+        width: 220px;
+        height: 280px;
+    }
+}
